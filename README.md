@@ -1,6 +1,6 @@
-# Jaswanth Sanjay
-
-I build AI that runs on your phone.
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Jaswanth Sanjay. I build AI that runs on your phone.">
+</p>
 
 Computer Engineering student at Parul University, Vadodara (class of 2028).
 
@@ -13,7 +13,9 @@ Computer Engineering student at Parul University, Vadodara (class of 2028).
 
 **ShadowText**: serverless, peer-to-peer messenger for Android over Tor. No phone number, no account.
 
-## Also built
+<details>
+<summary><b>Also built</b></summary>
+<br>
 
 | Project | What it does |
 |---|---|
@@ -21,6 +23,8 @@ Computer Engineering student at Parul University, Vadodara (class of 2028).
 | Atharva MCP Agent | Local LLaMA 3 agent with email, calendar and web search over MCP |
 | AI Call Assistant | Android call-handling app (MVVM, Room, Google Cloud APIs) |
 | SAR-Optical Fusion | Removes clouds from satellite imagery using Sentinel-1/2 data (PyTorch), for ISRO BAH 2026 |
+
+</details>
 
 ## Tools
 
